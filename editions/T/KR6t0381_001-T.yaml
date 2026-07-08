@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0381/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 御俗姓御文祖師聖人俗姓藤氏後長岡丞相内麿公末孫皇太后宮大進有範子本地彌陀如來化身號曇鸞大師再誕生年九歳春慈鎭和尚門人出家得度名範宴少納言公號楞嚴横川末流天台宗碩學二十九歳源空聖人禪室上足弟子眞宗一流專修專念義速凡夫直入眞心在家止住愚人報土往生抑今月二十八日祖師聖人遷化御正忌毎年親疏古今行者正忌存知當流名信心獲得行者正忌報謝行者木石御恩德迷盧八萬蒼溟三千報謝歟毎年例時一七箇日報恩謝德無二勤行七箇日報恩講門葉國郡來集退轉未安心行者報恩謝德義佛法信不信聽聞信心決定眞實眞實聖人報謝懇志聖人御往生年忌一百餘歳星霜御遺訓敎行信證名義眼前人口信當時眞宗行者眞實信心獲得人人目仁義名聞報謝號一念歸命眞實信心決定人人所詮水入歟一七箇日報恩講中他力本願專修一向念佛行者今月聖人御正日素意眞實眞實報恩謝德御佛事文明九年十一月初比俄爲報恩謝德染翰記之者也
+  hash: sha256:eba84fb9617ebe48ae57259dc5c4e4cbcaee1c67b8f291b814143ccdadfe34f4
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0381_T_001-0832b26.h.1, level: 2, head_text: 御俗姓御文}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0381_T_001-0832b26.h.1}
+  - {type: 'tls:div-end', offset: 368, content: '', id: KR6t0381_T_001-0832b26.h.1}
+metadata:
+  title: 御俗姓御文
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0381.xml
+hash: sha256:061cb32f1c75a18d72b4e71e63b1376f412bec66d908763275f707581e3115e4

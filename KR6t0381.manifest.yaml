@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0381/v1
+canonical_location: https://kanripo.org/bkk/KR6t0381/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0381_001.yaml, hash: 'sha256:7a9e7383548781223a3b5f11abb51ce901f1fb9a79b732a72c2092b043d992d8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0381_001.markers.yaml, hash: 'sha256:5dce33ecf96c978cc04fbc2ccc9dd9513bd72a124c6bcb5e4a69cfbbb88e5807'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 368
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0381_T_001-0832b26.h.1
+    span:
+    - body
+    - 0
+    - 368
+  label: 御俗姓御文
+  type: section
+  level: 2
+metadata:
+  title: 御俗姓御文
+  identifiers:
+    krp: KR6t0381
+    canon: T
+    vol: '83'
+    'no': '2670'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0381.xml
+  edition:
+    short: bkk
+hash: sha256:efa8caf8084993dd3523a93e3d8a255d331c8467428eb6526dce8c3e2dbea652
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
